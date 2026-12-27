@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" viewBox="0 0 420 260" role="img" aria-label="Schéma de la maquette : une machine Kali attaque à travers un pare-feu Stormshield qui sépare une DMZ et un réseau interne, chacun surveillé par Splunk">
+                    <defs><marker id="f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#4a5a52"/></marker></defs>
+                    <g fill="none" stroke="#4a5a52" stroke-width="1.5">
+                        <path d="M102 130H122" marker-end="url(#f)"/>
+                        <path d="M224 118H236V66H250" marker-end="url(#f)"/>
+                        <path d="M224 142H236V194H250" marker-end="url(#f)"/>
+                        <rect x="252" y="12" width="158" height="108" rx="8" stroke-dasharray="5 4"/>
+                        <rect x="252" y="140" width="158" height="108" rx="8" stroke-dasharray="5 4"/>
+                    </g>
+                    <g stroke-width="1.5">
+                        <rect x="10" y="104" width="92" height="52" rx="6" fill="#fbe9e4" stroke="#b4492d"/>
+                        <rect x="124" y="104" width="100" height="52" rx="6" fill="#fff" stroke="#0b6b3a"/>
+                        <rect x="264" y="40" width="134" height="30" rx="5" fill="#fff" stroke="#4a5a52"/>
+                        <rect x="264" y="80" width="134" height="30" rx="5" fill="#e2f2e8" stroke="#0b6b3a"/>
+                        <rect x="264" y="168" width="134" height="30" rx="5" fill="#fff" stroke="#4a5a52"/>
+                        <rect x="264" y="208" width="134" height="30" rx="5" fill="#e2f2e8" stroke="#0b6b3a"/>
+                    </g>
+                    <g font-size="13" text-anchor="middle" fill="#1c2621">
+                        <text x="56" y="126" font-weight="700">Kali</text><text x="56" y="144">attaquant</text>
+                        <text x="174" y="126" font-weight="700">Stormshield</text><text x="174" y="144">pare-feu</text>
+                        <text x="331" y="31" font-weight="700">DMZ</text><text x="331" y="60">Serveur exposé</text><text x="331" y="100">Splunk</text>
+                        <text x="331" y="159" font-weight="700">Réseau interne</text><text x="331" y="188">Active Directory</text><text x="331" y="228">Splunk</text>
+                    </g>
+                </svg>
