@@ -1,0 +1,45 @@
+name: Ranger le site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  ranger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Classer les fichiers et convertir le PHP en HTML
+        shell: python
+        run: |
+          import os, re, subprocess, glob
+          def r(t, a, b):
+              assert t.count(a) == 1, a
+              return t.replace(a, b)
+          for d in ('images', 'js', 'includes'): os.makedirs(d, exist_ok=True)
+          for f in glob.glob('*.jpg') + glob.glob('*.png') + glob.glob('*.svg'): os.rename(f, 'images/' + f)
+          for f in glob.glob('*.js'): os.rename(f, 'js/' + f)
+          for f in ('contact.php', 'donnees.php'):
+              if os.path.exists(f): os.rename(f, 'includes/' + f)
+          h = subprocess.run(['php', '-r', '$_SERVER["REQUEST_METHOD"]="GET"; require "./index.php";'], capture_output=True, text=True, check=True).stdout.lstrip()
+          h = re.sub(r'\s*<input type="hidden" name="jeton"[^>]*>', '', h)
+          h = re.sub(r'\s*<p class="piege".*?</p>', '', h)
+          h = r(h, '<form method="post" action="./#contacts" id="formulaire" novalidate>', '<form id="formulaire" novalidate>')
+          h = r(h, 'Envoyer le message</button>', "Préparer l'e-mail</button>")
+          h = r(h, 'Vos informations servent uniquement à vous répondre. Elles ne sont pas enregistrées sur ce site.', "Votre messagerie s'ouvre avec le message prêt à envoyer. Rien n'est enregistré sur ce site.")
+          assert '<?' not in h and 'jeton' not in h and h.startswith('<!DOCTYPE html>')
+          open('index.html', 'w').write(h)
+          j = open('js/script.js', newline='').read().replace('\r\n', '\n')
+          j = r(j, '// Vérification immédiate dans le navigateur ; le PHP vérifie toujours de son côté', '// Site statique : le formulaire vérifie les champs puis ouvre la messagerie du visiteur')
+          j = r(j, "$('#formulaire').addEventListener('submit', e => {", "$('#formulaire').addEventListener('submit', e => {\n  e.preventDefault();")
+          j = r(j, '  if (premier) { e.preventDefault(); premier.focus(); }', r"""  if (premier) { premier.focus(); return; }
+            const v = id => $('#' + id).value.trim();
+            const sujet = 'Portfolio : message de ' + v('nom');
+            const corps = `Nom : ${v('nom')}\nE-mail : ${v('email')}\n\n${v('message')}`.replace(/\r?\n/g, '\r\n');
+            location.href = `${$('#adresse').href}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;""")
+          open('js/script.js', 'w').write(j)
+          subprocess.run('rm -rf index.php includes', shell=True, check=True)
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Ranger les fichiers et passer le site en HTML"
+          git push
