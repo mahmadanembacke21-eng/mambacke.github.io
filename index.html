@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahamadane Mbacke – Portfolio Réseaux, Systèmes et Cybersécurité</title>
+    <meta name="description" content="Portfolio de Mahamadane Mbacke, étudiant en BUT3 Réseaux et Télécommunications, parcours Cybersécurité. Recherche un stage d'avril à juillet 2027.">
+    <script src="js/theme.js"></script>
+    <link rel="icon" href="images/icone.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#about">Aller au contenu</a>
+
+<header class="barre">
+    <a class="marque" href="#accueil">Mahamadane Mbacke</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+        <a href="#about">À propos</a><a href="#formations">Formations</a><a href="#experiences">Expériences</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#divers">Divers</a><a href="#cv">CV</a><a href="#contacts">Contacts</a>    </nav>
+    <button class="theme-bouton" type="button">Sombre</button>
+    <div class="progression" aria-hidden="true"></div>
+</header>
+
+<div class="hero" id="accueil">
+    <canvas id="reseau" aria-hidden="true"></canvas>
+    <div class="hero-contenu">
+        <div class="hero-texte">
+            <img id="moncv" src="images/photo.jpg" alt="Portrait de Mahamadane Mbacke" width="140" height="140">
+            <h1>Mahamadane Mbacke</h1>
+            <p class="role">Étudiant en BUT3 Réseaux et Télécommunications, parcours <span id="role">Cybersécurité</span></p>
+            <p>Je recherche un stage d'avril à juillet 2027.</p>
+            <p class="actions">
+                <a class="bouton clair" href="#projets">Voir mes projets</a>
+                <a class="bouton contour" href="#contacts">Me contacter</a>
+            </p>
+        </div>
+        <div class="terminal" hidden>
+            <div class="terminal-titre">Terminal : tapez une commande ou choisissez-en une</div>
+            <div class="terminal-sortie" role="log" aria-live="polite" tabindex="0" aria-label="Résultats du terminal"></div>
+            <form class="terminal-saisie">
+                <label for="commande">visiteur@portfolio:~$</label>
+                <input id="commande" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40">
+            </form>
+            <div class="terminal-choix"></div>
+        </div>
+    </div>
+</div>
+
+<main>
+<section id="about">
+    <h2>À propos de moi</h2>
+    <div class="apparait texte">
+        <p>Je m'appelle <strong>Mahamadane Mbacke</strong> et je suis étudiant en <strong>troisième année de BUT Réseaux et Télécommunications, parcours Cybersécurité</strong>, à l'Université Clermont Auvergne.</p>
+        <p>Je recherche un <strong>stage d'avril à juillet 2027</strong> en administration réseaux, systèmes et sécurité informatique. Il pourrait aboutir à une <strong>alternance de deux ans</strong> à partir de septembre 2027, dans le cadre d'un master.</p>
+        <p>Ma démarche repose sur <strong>la curiosité</strong>, <strong>l'adaptabilité</strong>, <strong>le sens de l'écoute</strong> et <strong>l'esprit critique</strong>.</p>
+    </div>
+</section>
+
+<section id="formations">
+    <h2>Formations</h2>
+    <div class="frise">        <article class="etape apparait">
+            <h3>BUT Réseaux et Télécommunications, parcours Cybersécurité</h3>
+            <p class="lieu"><strong>En cours (3e année)</strong>, IUT Clermont Auvergne, site d&#039;Aubière</p>
+            <p>Administration des réseaux et des systèmes, cybersécurité, télécommunications, téléphonie et programmation.</p>                    </article>
+            <article class="etape apparait">
+            <h3>Baccalauréat en sciences expérimentales</h3>
+            <p class="lieu"><strong>2024</strong>, École privée Fallou Galass, Diourbel, Sénégal, mention Bien</p>
+            <p>Sciences de la vie et de la Terre (SVT), physique, chimie et mathématiques.</p>                    </article>
+    </div>
+</section>
+
+<section id="experiences">
+    <h2>Expériences</h2>
+    <div class="frise">        <article class="etape apparait">
+            <h3>Enquêteur sur le réseau T2C, campagne 2026</h3>
+            <p class="lieu"><strong>11/2026 – 12/2026</strong>, Institut TEST, pour le SMTC de l&#039;agglomération clermontoise, Clermont-Ferrand</p>
+            <p>Enquête Origine-Destination, destinée à mieux connaître les déplacements des voyageurs et à préparer l&#039;évolution de l&#039;offre de transport.</p>                            <ul><li>Interroger les voyageurs en face à face, à bord des véhicules du réseau</li><li>Saisir sur tablette le trajet, les correspondances, le motif et le titre de transport</li><li>Compter les voyageurs</li><li>Suivre un planning en autonomie et recueillir des données fiables</li></ul>
+                    </article>
+            <article class="etape apparait">
+            <h3>Agent d&#039;accueil</h3>
+            <p class="lieu"><strong>07/2026 – 08/2026</strong>, Dax</p>
+                                        <ul><li>Accueillir, informer et orienter le public</li><li>Gérer les demandes en autonomie</li></ul>
+                    </article>
+            <article class="etape apparait">
+            <h3>Stage en réseaux et télécommunications</h3>
+            <p class="lieu"><strong>04/2026 – 06/2026</strong>, Art Vidéo, Cournon-d&#039;Auvergne</p>
+                                        <ul><li>Wi-Fi : participer à la rénovation du réseau de résidences du Crous de Clermont-Ferrand, en cartographiant le signal en 2,4 et 5 GHz (NetSpot, WiFi Heatmap) et en mesurant les débits TCP et UDP (iPerf)</li><li>IPTV : participer au déploiement de la télévision sur IP dans un hôtel, de la réception TNT et satellite à la diffusion en multicast</li><li>Internet par satellite : participer à des installations chez les clients</li></ul>
+                    </article>
+            <article class="etape apparait">
+            <h3>Aide à domicile</h3>
+            <p class="lieu"><strong>01/2025 – 06/2025</strong>, Clermont-Ferrand</p>
+            <p>Accompagnement quotidien et entretien du logement, avec patience, fiabilité et autonomie.</p>                    </article>
+            <article class="etape apparait">
+            <h3>Cours de langues</h3>
+            <p class="lieu"><strong>02/2022 – 08/2024</strong>, Institut privé de gestion, Dakar, Sénégal</p>
+            <p>Soutien personnalisé aux élèves en difficulté.</p>                    </article>
+            <article class="etape apparait">
+            <h3>Bénévolat</h3>
+            <p class="lieu"><strong>04/2023 – 04/2024</strong>, Association des jeunes de Touba, Touba, Sénégal</p>
+            <p>Participation à des projets d&#039;équipe, dont la distribution de denrées alimentaires aux personnes dans le besoin.</p>                    </article>
+    </div>
+</section>
+
+<section id="competences">
+    <h2>Compétences</h2>
+    <div class="cyber apparait">
+        <h3>Cybersécurité</h3>
+        <div class="grille quatre">
+                            <div>
+                    <h4>Analyse de risques</h4>
+                    <ul class="etiquettes"><li>EBIOS</li><li>Agile Risk Manager</li><li>MITRE ATT&amp;CK</li><li>Scénarios opérationnels</li></ul>
+                </div>
+                            <div>
+                    <h4>Protection du réseau</h4>
+                    <ul class="etiquettes"><li>Stormshield</li><li>Filtrage</li><li>NAT</li><li>DMZ</li><li>Proxy</li><li>Certificats TLS</li></ul>
+                </div>
+                            <div>
+                    <h4>Supervision et détection</h4>
+                    <ul class="etiquettes"><li>Splunk</li><li>Syslog</li><li>Sysmon</li><li>Notions de Suricata</li><li>Notions de Wazuh</li></ul>
+                </div>
+                            <div>
+                    <h4>Tests d&#039;intrusion</h4>
+                    <ul class="etiquettes"><li>Kali Linux</li><li>Reconnaissance</li><li>Scan</li><li>Analyse de vulnérabilités</li><li>Exploitation en laboratoire</li></ul>
+                </div>
+                    </div>
+    </div>
+    <div class="grille">
+                    <div class="bloc apparait">
+                <h3>Techniques</h3>
+                                    <h4>Réseaux</h4>
+                    <p>Routeurs, switchs, VLAN, QoS, MPLS, DHCP, DNS, RADIUS, HTTPS</p>                                    <h4>Systèmes et virtualisation</h4>
+                    <p>Linux Debian, Windows, Zabbix, VMware, VirtualBox, Docker</p>                                    <h4>Télécommunications</h4>
+                    <p>Wi-Fi, LoRaWAN, IPTV, réception TNT et satellite, téléphonie</p>                                    <h4>Programmation</h4>
+                    <p>Python, PowerShell, Arduino, HTML/CSS</p>                            </div>
+                    <div class="bloc apparait">
+                <h3>Linguistiques</h3>
+                                    <h4>Wolof</h4>
+                    <p>Langue maternelle</p>                                    <h4>Français</h4>
+                    <p>Bilingue (C2)</p>                                    <h4>Anglais</h4>
+                    <p>Intermédiaire supérieur (B2)</p>                                    <h4>Arabe</h4>
+                    <p>Intermédiaire (B1)</p>                                    <h4>Espagnol</h4>
+                                                </div>
+                    <div class="bloc apparait">
+                <h3>Humaines</h3>
+                                    <h4>Capacité d&#039;adaptation</h4>
+                    <p>À l&#039;aise avec de nouveaux outils et de nouveaux environnements</p>                                    <h4>Curiosité</h4>
+                    <p>Veille et apprentissage réguliers</p>                                    <h4>Sens de l&#039;écoute</h4>
+                    <p>Développé au contact des clients, du public et des voyageurs</p>                                    <h4>Esprit critique</h4>
+                    <p>Analyse et résolution de problèmes</p>                            </div>
+            </div>
+</section>
+
+<section id="projets">
+    <h2>Mes projets</h2>
+    <div class="filtres" role="group" aria-label="Filtrer les projets" hidden>
+        <button type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+        <button type="button" data-filtre="cyber" aria-pressed="false">Cybersécurité</button><button type="button" data-filtre="reseaux" aria-pressed="false">Réseaux et télécoms</button><button type="button" data-filtre="code" aria-pressed="false">Programmation</button>    </div>
+    <p class="cache" id="filtre-etat" role="status"></p>
+    <div class="projects-container">
+                    <article class="project apparait" id="sae503" data-categories="cyber reseaux">
+                <img src="images/schema-sae503.svg" alt="Schéma : une machine Kali attaque à travers un pare-feu Stormshield qui sépare une DMZ et un réseau interne, chacun surveillé par Splunk" loading="lazy">                <h3><span class="numero">SAE 5.03</span> Sécurisation et supervision d&#039;un système d&#039;information</h3>
+                <p>Un scénario d&#039;attaque complet et la maquette pour apprendre à le détecter et à le bloquer.</p>
+                <ul class="etiquettes"><li>EBIOS</li><li>MITRE ATT&amp;CK</li><li>Stormshield</li><li>Splunk</li><li>Wazuh</li><li>Kali</li></ul>
+                <div class="details">
+                    <p><strong>Contexte&nbsp;:</strong><br>Étudier comment un attaquant peut compromettre un système d&#039;information, puis comment le détecter et le bloquer.</p><p><strong>Objectif&nbsp;:</strong><br>Comparer une version vulnérable et une version sécurisée de la même infrastructure, pour prouver l&#039;efficacité de chaque mesure.</p><p><strong>Mission&nbsp;:</strong><br>À partir d&#039;une analyse de risques EBIOS, j&#039;ai conçu un scénario d&#039;attaque fondé sur MITRE ATT&amp;CK, du repérage au rançongiciel, ainsi que la maquette pour le rejouer. J&#039;ai associé une alerte à chaque étape avec Splunk, Suricata et Wazuh.</p><p><strong>Résultat&nbsp;:</strong><br>Le scénario, l&#039;architecture et le plan de détection sont définis. Prochaine étape : rejouer l&#039;attaque sur les deux versions, avant et après VPN, correctifs, cloisonnement et sauvegardes.</p>                </div>
+                <button class="ouvrir" type="button" hidden>Voir le détail<span class="cache"> du projet SAE 5.03</span></button>
+            </article>
+                    <article class="project apparait" id="sae501" data-categories="reseaux code">
+                <img src="images/lorawan.jpg" alt="Capteur du projet : carte Arduino UNO et module LoRa Dragino LA66" loading="lazy">                <h3><span class="numero">SAE 5.01</span> Supervision thermique d&#039;un PC par LoRaWAN</h3>
+                <p>Un capteur alerte Zabbix par radio, qui met le PC en veille en cas de surchauffe.</p>
+                <ul class="etiquettes"><li>LoRaWAN</li><li>Arduino</li><li>Zabbix</li><li>Python</li><li>PowerShell</li><li>MQTT</li></ul>
+                <div class="details">
+                    <p><strong>Contexte&nbsp;:</strong><br>Introduire LoRaWAN dans la formation, avec une mise en œuvre complète et une étude du protocole.</p><p><strong>Objectif&nbsp;:</strong><br>Surveiller la température d&#039;un PC à distance et le protéger automatiquement en cas de surchauffe.</p><p><strong>Mission&nbsp;:</strong><br>J&#039;ai relié un capteur Arduino à une passerelle Dragino, à The Things Network et à un serveur Zabbix sous Debian. J&#039;ai développé les scripts en Python et PowerShell, et sécurisé la chaîne : chiffrement AES-128 et TLS, comptes dédiés, moindre privilège.</p><p><strong>Résultat&nbsp;:</strong><br>La chaîne fonctionne de bout en bout : une mesure toutes les 3 minutes, une alerte en cas de surchauffe, puis la mise en veille prolongée et le réveil automatique du PC.</p>                </div>
+                <button class="ouvrir" type="button" hidden>Voir le détail<span class="cache"> du projet SAE 5.01</span></button>
+            </article>
+                    <article class="project apparait" id="iptv" data-categories="reseaux">
+                <img src="images/iptv.jpg" alt="Mesureur de champ PROMAX affichant le spectre d&#039;un signal TNT" loading="lazy">                <h3><span class="numero">Stage</span> Déploiement IPTV dans un hôtel</h3>
+                <p>Des chaînes TNT et satellite distribuées dans les chambres par le réseau Ethernet.</p>
+                <ul class="etiquettes"><li>IPTV</li><li>Multicast</li><li>TNT</li><li>Satellite</li><li>PROMAX</li></ul>
+                <div class="details">
+                    <p><strong>Contexte&nbsp;:</strong><br>Un hôtel souhaitait proposer à une clientèle internationale les chaînes de la TNT et du satellite dans toutes ses chambres.</p><p><strong>Objectif&nbsp;:</strong><br>Recevoir ces chaînes et les distribuer sur le réseau Ethernet déjà en place.</p><p><strong>Mission&nbsp;:</strong><br>J&#039;ai participé à l&#039;installation de l&#039;antenne et des paraboles, au contrôle du signal avec un mesureur de champ PROMAX, à la configuration des flux multicast avec un technicien spécialisé, puis aux tests dans les chambres.</p><p><strong>Résultat&nbsp;:</strong><br>Le système a été mis en service et diffuse les chaînes demandées par le client.</p>                </div>
+                <button class="ouvrir" type="button" hidden>Voir le détail<span class="cache"> du projet Stage</span></button>
+            </article>
+                    <article class="project apparait" id="sae102" data-categories="reseaux">
+                                <h3><span class="numero">SAE 1.02</span> Réseau informatique</h3>
+                <p>Les bases d&#039;un réseau d&#039;entreprise, avec le parcours Cisco CCNA.</p>
+                <ul class="etiquettes"><li>Cisco</li><li>Routage</li><li>Wi-Fi</li></ul>
+                <div class="details">
+                    <p><strong>Contexte&nbsp;:</strong><br>Comprendre les briques du réseau : équipements, terminaux et protocoles (IP, DHCP, DNS, mail, web).</p><p><strong>Objectif&nbsp;:</strong><br>Installer un réseau : switchs, routeur d&#039;accès Internet, point d&#039;accès Wi-Fi, segmentation, adressage, routage et postes clients.</p><p><strong>Mission&nbsp;:</strong><br>Étudier les modules du parcours Cisco CCNA et passer les tests associés, jusqu&#039;à l&#039;examen final contrôlé en classe.</p>                </div>
+                <button class="ouvrir" type="button" hidden>Voir le détail<span class="cache"> du projet SAE 1.02</span></button>
+            </article>
+                    <article class="project apparait" id="sae104" data-categories="code">
+                                <h3><span class="numero">SAE 1.04</span> Portfolio</h3>
+                <p>Ce site, commencé en première année et enrichi depuis.</p>
+                <ul class="etiquettes"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+                <div class="details">
+                    <p><strong>Contexte&nbsp;:</strong><br>Développer mes premières pages personnelles.</p><p><strong>Objectif&nbsp;:</strong><br>Créer un site web pour construire mon identité numérique professionnelle.</p><p><strong>Mission&nbsp;:</strong><br>Présenter mon parcours, mes compétences et mes projets.</p><p><strong>Résultat&nbsp;:</strong><br>Le site que vous consultez en ce moment.</p>                </div>
+                <button class="ouvrir" type="button" hidden>Voir le détail<span class="cache"> du projet SAE 1.04</span></button>
+            </article>
+                    <article class="project apparait" id="sae105" data-categories="code">
+                                <h3><span class="numero">SAE 1.05</span> Traitement de données</h3>
+                <p>Un script qui calcule les heures de cours à partir de l&#039;emploi du temps.</p>
+                <ul class="etiquettes"><li>Python</li></ul>
+                <div class="details">
+                    <p><strong>Contexte&nbsp;:</strong><br>Traiter les données du système d&#039;information pour répondre à un besoin interne.</p><p><strong>Objectif&nbsp;:</strong><br>Afficher les modules d&#039;un enseignant, ses heures de CM, TD et TP, et leur total en équivalent TD.</p><p><strong>Mission&nbsp;:</strong><br>Extraire les données de l&#039;emploi du temps et écrire un script Python qui s&#039;adapte au nom saisi.</p>                </div>
+                <button class="ouvrir" type="button" hidden>Voir le détail<span class="cache"> du projet SAE 1.05</span></button>
+            </article>
+            </div>
+
+    <div class="attaque apparait">
+        <h3>SAE 5.03 : suivre l'attaque, étape par étape</h3>
+        <p class="attaque-aide">Pour chaque étape du scénario : l'action de l'attaquant, sa détection et la protection.</p>
+        <ol>
+                            <li>
+                    <h4>1. Repérage</h4>
+                    <dl>
+                        <div class="rouge"><dt>Attaque</dt><dd>L&#039;attaquant scanne l&#039;adresse publique pour trouver un service exposé.</dd></div>
+                        <div class="orange"><dt>Détection</dt><dd>Le pare-feu et l&#039;IDS signalent le scan réseau.</dd></div>
+                        <div class="vert"><dt>Protection</dt><dd>Remplacer l&#039;accès exposé par un VPN.</dd></div>
+                    </dl>
+                </li>
+                            <li>
+                    <h4>2. Accès initial</h4>
+                    <dl>
+                        <div class="rouge"><dt>Attaque</dt><dd>Il exploite une vulnérabilité du serveur exposé dans la DMZ.</dd></div>
+                        <div class="orange"><dt>Détection</dt><dd>Splunk remonte une alerte : service exposé compromis.</dd></div>
+                        <div class="vert"><dt>Protection</dt><dd>Appliquer les correctifs et fermer la redirection de port.</dd></div>
+                    </dl>
+                </li>
+                            <li>
+                    <h4>3. Persistance</h4>
+                    <dl>
+                        <div class="rouge"><dt>Attaque</dt><dd>Il crée un compte caché et efface des journaux pour rester discret.</dd></div>
+                        <div class="orange"><dt>Détection</dt><dd>Wazuh repère le compte non autorisé et les journaux modifiés.</dd></div>
+                        <div class="vert"><dt>Protection</dt><dd>Centraliser les journaux hors de la machine attaquée.</dd></div>
+                    </dl>
+                </li>
+                            <li>
+                    <h4>4. Escalade</h4>
+                    <dl>
+                        <div class="rouge"><dt>Attaque</dt><dd>Il explore le réseau interne et vise le contrôleur de domaine Active Directory.</dd></div>
+                        <div class="orange"><dt>Détection</dt><dd>Les journaux Active Directory révèlent une activité anormale.</dd></div>
+                        <div class="vert"><dt>Protection</dt><dd>Corriger la vulnérabilité du contrôleur de domaine.</dd></div>
+                    </dl>
+                </li>
+                            <li>
+                    <h4>5. Mouvement latéral</h4>
+                    <dl>
+                        <div class="rouge"><dt>Attaque</dt><dd>Il passe du serveur aux postes des utilisateurs.</dd></div>
+                        <div class="orange"><dt>Détection</dt><dd>Une alerte signale le passage vers les postes.</dd></div>
+                        <div class="vert"><dt>Protection</dt><dd>Cloisonner les réseaux et filtrer les flux entre eux.</dd></div>
+                    </dl>
+                </li>
+                            <li>
+                    <h4>6. Impact</h4>
+                    <dl>
+                        <div class="rouge"><dt>Attaque</dt><dd>Il supprime les sauvegardes puis chiffre les données : rançongiciel.</dd></div>
+                        <div class="orange"><dt>Détection</dt><dd>Alerte critique : chiffrement massif et exfiltration.</dd></div>
+                        <div class="vert"><dt>Protection</dt><dd>Garder des sauvegardes hors ligne.</dd></div>
+                    </dl>
+                </li>
+                    </ol>
+    </div>
+</section>
+
+<section id="divers">
+    <h2>Divers</h2>
+    <h3>Lecture</h3>
+    <div class="avec-images">
+        <p>Depuis le collège, la lecture est l'une de mes grandes passions&nbsp;: histoire, littérature et développement personnel. <cite>Une si longue lettre</cite>, de Mariama Bâ, raconte les difficultés que rencontrent des femmes sénégalaises dans la vie conjugale. <cite>Un long chemin vers la liberté</cite>, de Nelson Mandela, a changé mon regard sur la tolérance&nbsp;: à travers son autobiographie, il dénonce les injustices subies par son peuple et défend l'égale dignité de tous.</p>
+        <div class="livres">
+            <img src="images/une_si_longue_lettre.png" alt="Couverture du livre Une si longue lettre" loading="lazy">
+            <img src="images/unlongchemin.png" alt="Couverture du livre Un long chemin vers la liberté" loading="lazy">
+        </div>
+    </div>
+    <h3>Écriture et actualité internationale</h3>
+    <div class="avec-images">
+        <p>J'écris des articles engagés et je suis de près les débats politiques et les relations internationales, notamment les relations entre la France et l'Afrique et l'émergence des BRICS. Cela m'apprend à me documenter, à croiser les sources et à argumenter.</p>
+        <img class="photo" src="images/journaux.jpg" alt="Pile de journaux" loading="lazy">
+    </div>
+    <h3>Sport</h3>
+    <p>Je pratique le football en amateur et la course à pied, seul et en groupe.</p>
+</section>
+
+<section id="cv" class="centre">
+    <h2>CV</h2>
+    <a class="bouton" href="CV_Mahamadane_Mbacke.pdf" target="_blank" rel="noopener">Voir mon CV (PDF)</a>
+</section>
+
+<section id="contacts">
+    <h2>Contacts</h2>
+    <div class="contact-grille">
+        <div>
+            <p>Vous proposez un stage ou une alternance&nbsp;? Écrivez-moi avec le formulaire ou directement&nbsp;:</p>
+            <p><strong>E-mail&nbsp;:</strong> <a id="adresse" href="mailto:mahamadane.mbacke@etu.uca.fr">mahamadane.mbacke@etu.uca.fr</a></p>
+            <p><button class="copier" type="button" hidden>Copier l'adresse</button></p>
+            <p><strong>LinkedIn&nbsp;:</strong> <a href="https://www.linkedin.com/in/mahamadane-mbacke-a60105346" target="_blank" rel="noopener">Mahamadane Mbacke</a></p>
+        </div>
+        <form id="formulaire" novalidate>
+                            <p><label for="nom">Nom</label>
+                <input id="nom" name="nom" type="text" autocomplete="name" maxlength="80" required value="">
+                </p>
+                            <p><label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required value="">
+                </p>
+                        <p><label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" maxlength="3000" required></textarea>
+            </p>
+            <button class="bouton" type="submit">Préparer l'e-mail</button>
+            <p class="petit">Votre messagerie s'ouvre avec le message prêt à envoyer. Rien n'est enregistré sur ce site.</p>
+        </form>
+    </div>
+</section>
+</main>
+
+<dialog id="fenetre" aria-labelledby="fenetre-titre">
+    <button class="fermer" type="button">Fermer</button>
+    <h2 id="fenetre-titre"></h2>
+    <div id="fenetre-contenu"></div>
+</dialog>
+
+<footer><p>&copy; 2026 Mahamadane Mbacke. Tous droits réservés.</p></footer>
+</body>
+</html>

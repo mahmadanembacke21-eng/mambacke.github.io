@@ -244,8 +244,9 @@ if (navigator.clipboard) {
     setTimeout(() => { copier.textContent = "Copier l'adresse"; }, 2000);
   });
 }
-// Vérification immédiate dans le navigateur ; le PHP vérifie toujours de son côté
+// Site statique : le formulaire vérifie les champs puis ouvre la messagerie du visiteur
 $('#formulaire').addEventListener('submit', e => {
+  e.preventDefault();
   const regles = {
     nom: [v => v.length >= 2, 'Indiquez votre nom (2 à 80 caractères).'],
     email: [v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), 'Indiquez une adresse e-mail valide, par exemple nom@entreprise.fr.'],
@@ -261,5 +262,9 @@ $('#formulaire').addEventListener('submit', e => {
     champ.after(s); champ.setAttribute('aria-invalid', 'true'); champ.setAttribute('aria-describedby', s.id);
     premier ??= champ;
   }
-  if (premier) { e.preventDefault(); premier.focus(); }
+  if (premier) { premier.focus(); return; }
+  const v = id => $('#' + id).value.trim();
+  const sujet = 'Portfolio : message de ' + v('nom');
+  const corps = `Nom : ${v('nom')}\nE-mail : ${v('email')}\n\n${v('message')}`.replace(/\r?\n/g, '\r\n');
+  location.href = `${$('#adresse').href}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
 });
